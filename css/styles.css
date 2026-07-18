@@ -1,0 +1,91 @@
+ /* Changing default margin & padding of body*/
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+/* Styling for the header section */
+header {
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    background-color: #2c3e50; /* Dark blue background */
+    padding: 10px;
+}
+
+/* Styling for the navigation menu */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    margin: 32px 0;
+}
+
+/* Navigation items with spacing */
+nav ul li {
+    font-weight: 700;
+    margin-right: 16px;
+}
+
+/* Styling for navigation links */
+nav ul li a {
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+/* Hover effect for buttons */
+nav ul li a:hover {
+    color: red;  
+    text-decoration: underline; /* Gives underline below the navigation icon on hover*/
+}
+
+/* General styling for sections */
+section {
+    padding: 32px;
+    text-align: center;
+    background-color: #ecf0f1; /* Light gray background */
+}
+
+/* Styling for section titles */
+h2 {
+    color: #2c3e50; /* Dark blue text */
+}
+
+/* Styling for the footer section */
+footer {
+    background-color: #2c3e50; /* Dark blue background */
+    color: white;
+    padding: 16px;
+    display: flex;
+    justify-content: space-around;
+}
+.footer-section ul { 
+    list-style: none; 
+    padding: 0; 
+}
+.footer-section ul li { 
+    padding: 5px 0; 
+}
+.footer-section ul li a { 
+    color: white; 
+    text-decoration: none; 
+}
+
+/* Hover effect on footer quick liink texts */
+.footer-section ul li a:hover { 
+    text-decoration: underline;
+    color: orangered;
+}
+
+/* Styling for copyright section */
+.copyright { 
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+}

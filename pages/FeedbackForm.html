@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- meta tag for search engine optimization -->
+        <meta name="owner" content="Rupesh Nayak, Elle Shrestha, Dikshika Gurung, Manish Thapa"/>
+        <meta name="description" content="One of the most trusted, popular and pioneer watch store in Nepal"/>
+        <meta name="keywords" content="watch, kids watch, luxury watch, smartwatch, classic watch, women's watch, sports watch"/>
+        <title>Feedback Form - Time Keepers</title>
+
+        <!-- This is the link of the external CSS file -->
+        <link rel="stylesheet" href="../css/styles.css"> 
+        <style>
+            /* Container for the contact form */
+            .contact-form {
+                max-width: 600px;
+                margin: 50px auto;
+                padding: 20px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+                background-color: #f9f9f9;
+            }
+  
+            /* Style for form labels */
+            label {
+                display: block;
+                margin-bottom: 8px;
+                font-weight: bold;
+            }
+  
+            /* Style for input fields and textarea */
+            input[type="text"],
+            input[type="email"],
+            input[type="tel"],
+            textarea {
+                width: 95%;
+                padding: 10px;
+                margin-bottom: 15px;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+            }
+  
+            /* Style for the textarea field */
+            textarea {
+                height: 150px;
+                resize: vertical;
+            }
+  
+            /* Style for the submit button */
+            button[type="submit"] {
+                width: 100%;
+                padding: 10px;
+                background-color: #333;
+                color: white;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+                font-size: 16px;
+                font-weight: bold;
+            }
+  
+            button[type="submit"]:hover {
+                background-color: #555;
+            }
+        </style>
+        <script src="../js/script.js"></script>
+    </head>
+    <body>
+        <!-- Header section -->
+        <header>
+            <!-- Website logo with inline CSS -->
+            <img src="../images/logo.png" alt="Shop logo" style="width: 200px; height: auto; margin: 0; padding: 0;">
+            <!-- Navigation Menu -->
+            <nav> 
+                <ul>
+                    <li><a href="../Home.html">Home</a></li>
+                    <li><a href="../pages/Blog.html">Blog</a></li>
+                    <li><a href="../pages/Products.html">Products</a></li>
+                    <li><a href="../pages/Research.html">Research</a></li>
+                    <li><a href="../pages/AboutUs.html">About Us</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Dynamic greeting message and Clock -->
+        <div id="greetingClock" style="font-size: 32px; color: orangered; text-align: center; margin-top: 20px;"></div>
+        <!-- Feedback form -->
+        <h1 style="text-align: center; margin: 1rem;">Feedback Form</h1>
+        <div class="contact-form">
+          <form name="feedback" onsubmit="validateFeedback()">
+            <label>First Name:</label>
+            <input type="text" name="fname"> <!-- First Name input field -->
+
+            <label>Middle Name:</label>
+            <input type="text" name="mname" placeholder="(Optional)"> <!-- Middle Name input field -->
+
+            <label>Last Name:</label>
+            <input type="text" name="lname"> <!-- Last Name input field -->
+            
+            <label>Email:</label>
+            <input type="email" name="email"> <!-- Email input field -->
+            
+            <label>Phone:</label>
+            <input type="tel" name="phone" pattern="\d{10}" placeholder="10 - Digit Number(XXXXXXXXXX)"> <!-- Phone input field accepting only 10 digit numbers -->
+            
+            <label>Feedback:</label>
+            <textarea name="message" placeholder="Give your Feedback here"></textarea> <!-- Feedback textarea -->
+            
+            <button type="submit">Submit</button> <!-- Submit button -->
+          </form>
+        </div>
+        <!-- Footer section -->
+        <footer>
+            <div class="footer-section"> 
+                <h3>Contact Us</h3> 
+                <ul> 
+                    <li>Email: timekeepers@gmai.com</li> 
+                    <li>Phone: 9800000000</li> 
+                    <li>Address: Putalisadak, Kathmandu, Nepal</li> 
+                </ul> 
+            </div>
+            <div class="footer-section"> 
+                <h3>Menu</h3> 
+                <ul> 
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="../pages/Blog.html">Blog</a></li>
+                    <li><a href="../pages/Products.html">Products</a></li>
+                    <li><a href="../pages/Research.html">Research</a></li>
+                    <li><a href="../pages/AboutUs.html">About Us</a></li> 
+                </ul> 
+            </div>
+            <div class="footer-section">
+                <h3>Collections</h3>
+                <ul>
+                    <li><a href="../pages/Products.html#LuxuryCollection">Luxury Collection</a></li>
+                    <li><a href="../pages/Products.html#SportsCollection">Sports Collection</a></li>
+                    <li><a href="../pages/Products.html#Men'sCollection">Men's Collection</a> </li>
+                    <li><a href="../pages/Products.html#KidsCollection">Kids Collection</a></li>
+                    <li><a href="../pages/Products.html#Women'sCollection">Women's Collection</a></li>
+                    <li><a href="../pages/Products.html#SmartwatchCollection">Smartwatch Collection</a></li>
+                </ul>
+            </div>
+        </footer>
+        <div class="copyright">
+            &copy;2025 Time Keepers. All rights reserved.
+        </div>
+    </body>
+</html>

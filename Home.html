@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- meta tag for search engine optimization -->
+        <meta name="owner" content="Rupesh Nayak, Elle Shrestha, Dikshika Gurung, Manish Thapa"/>
+        <meta name="description" content="One of the most trusted, popular and pioneer watch store in Nepal"/>
+        <meta name="keywords" content="watch, kids watch, luxury watch, smartwatch, classic watch, women's watch, sports watch"/>
+        <title>Home - Time Keepers</title>
+
+        <!-- This is the link of the external CSS file -->
+        <link rel="stylesheet" href="../css/styles.css"> 
+        
+        <!-- Using Internal CSS -->
+        <style>
+            .collection { 
+                margin: 5px;
+                border: 1px solid #bdc3c7;
+                display: inline-block;
+                background-color: white; 
+                width: 30%;
+            }
+            .collection img {
+                width: 100%;
+                height: auto;
+                transition: transform 0.3s ease, filter 0.3s ease; /* Adds transition for hover effect */
+            }
+
+            /* Hover effect on the images */ 
+            .collection img:hover { 
+                transform: scale(1.07); /* Scale or level up the image */ 
+            }
+
+            /* Hover effect on Collection Names */
+            .collection a:hover {
+                color: red;
+                text-decoration: underline;
+            }
+            /* Styling for blog articles */
+            article {
+                border: 1px solid #bdc3c7;
+                padding: 16px;
+                margin: 16px;
+                background-color: white;
+                text-align: left;
+            }
+            /* Ensure images are responsive */
+            .member img {
+                display: inline;
+                width: 20%;
+                height: auto;
+                transition: transform 0.3s ease, filter 0.3s ease; /* Add transition effects */
+            }
+            /* Hover effect on the image */ 
+            .member img:hover { 
+                transform: scale(1.07); /* Scale up the image */ 
+            }
+
+        </style>
+        <script>
+            // Internal JS for Dynamic message display
+            document.addEventListener('DOMContentLoaded', () => { // Ensures that the JS code runs only after fully loading HTML document
+                const messages = [
+                    "Welcome to Time Keepers!",
+                    "Check out our latest collections!",
+                    "Don't miss our special offers(Discounts)!",
+                    "Explore our blog section!",
+                ];
+                let a = 0;
+                const text = document.getElementById('text'); //selection of element with "text" as id to change the elements inside it using JS
+
+                function updateText() {
+                    text.textContent = messages[a];
+                    a = (a + 1) % messages.length;
+                }
+
+                setInterval(updateText, 3000); // Update the message every 3 seconds
+                updateText(); // Initial call to display the first message immediately
+            });
+
+        </script>
+        
+    </head>
+    <body>
+
+        <!-- Header section -->
+        <header>
+            <!-- Website logo with inline CSS -->
+            <img src="../images/logo.png" alt="Shop logo" style="width: 200px; height: auto; margin: 0; padding: 0;">
+
+            <!-- Navigation Menu -->
+            <nav> 
+                <ul>
+                    <!-- Links to different pages of the website -->
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="../pages/Blog.html">Blog</a></li>
+                    <li><a href="../pages/Products.html">Products</a></li>
+                    <li><a href="../pages/Research.html">Research</a></li>
+                    <li><a href="../pages/AboutUs.html">About Us</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- Section for displaying dynamic messages -->
+        <div id="text" style="font-size: 32px; color: burlywood; background-color: #2c3e50; text-align: center;"></div>
+
+        <!-- Img tag with inline CSS-->
+        <img src="../images/Time Keepers1.jpg" alt="Wide Watch Image" style="width: 100%; height: auto;  margin: 0;">
+        
+        <!-- Featured collections section -->
+        <section>
+            <h2><a href="../pages/Products.html">Featured Products</a></h2>
+            <div class="collection">
+                <img src="../images/Luxury Collection.jpg" alt="Luxury Watch"> <!-- Image of the Luxury watch -->
+                <a href="../pages/Products.html#LuxuryCollection"><h3>Luxury Collection</h3></a> <!-- Link to Luxury Collection Section of Products page -->
+            </div>
+            <div class="collection">
+                <img src="../images/Sports collection.jpg" alt="Sports Watch"> <!-- Image of the Sports watch -->
+                <a href="../pages/Products.html#SportsCollection"><h3>Sports Collection</h3></a> <!-- Link to Sports Collection Section of Products page -->
+            </div>
+            <div class="collection">
+                <img src="../images/Men's collection.jpg" alt="Men's Watch"> <!-- Image of the Men's watch -->
+                <a href="../pages/Products.html#Men'sCollection"><h3>Men's Collection</h3></a> <!-- Link to Men's Collection Section of Products page -->
+            </div>
+            <div class="collection">
+                <img src="../images/Kids collection.jpg" alt="Kids Watch"> <!-- Image of the Kids watch -->
+                <a href="../pages/Products.html#KidsCollection"><h3>Kids Collection</h3></a> <!-- Link to Kids Collection Section of Products page -->
+            </div>
+            <div class="collection">
+                <img src="../images/Women's collection.jpg" alt="Women's Watch"> <!-- Image of the Women's watch -->
+                <a href="../pages/Products.html#Women'sCollection"><h3>Women's Collection</h3></a> <!-- Link to Women's Collection Section of Products page -->
+            </div>
+            <div class="collection">
+                <img src="../images/Smartwatch Collection.jpg" alt="SmartWatch"> <!-- Image of the Smartwatch -->
+                <a href="../pages/Products.html#SmartwatchCollection"><h3>Smartwatch Collection</h3></a> <!-- Link to Smartwatch Collection Section of Products page -->
+            </div>
+        </section>
+        <!-- overview of Blog Page -->
+        <article>
+            <h2 style="text-align: center;">Our Blog</h2>
+            <h3 style="color: #2c3e50;">Advancement in watch technology</h3>
+            <p>Technology advancement in watches have significantly improved performance 
+                and user experience. The watch industry has been transformed by smartwatches. 
+                It provides wide range of advanced features that attracts customers. Smartwatch 
+                contains health and fitness tracking device which provides information about persons 
+                condition, it also has smartphone connectivity features, heart monitoring features, 
+                sleep tracking features. Advance watches merges the style of analog design with the smart features.
+                Technology has completely changed how the watches were made and worn. Consumers wants stylish 
+                watches with more elegant features...................
+                <b><a href="../pages/Blog.html" style="color: orangered;">Learn More</a></b>
+            </p>
+        </article>
+        <!-- Overview of Research Page -->
+        <article style="border: 1px solid #bdc3c7; padding: 16px; margin: 16px; background-color: white; text-align: center;">
+            <h2 style="text-align: center;">Our Research</h2>
+            <a href="https://lookscart.com/"><img src="../images/footer_ref.jpg" alt="reference image" style="padding: 16px; width: 45%; height: auto;"></a>
+            <a href="../Home.html"><img src="../images/footer_ours.jpg" alt="website image" style="padding: 16px; width: 45%; height: auto;"></a>
+            <p>
+                The reference of footer of our website is taken from a very famous sunglass store in Nepal i.e. <a href="https://lookscart.com/">Lookscart</a>.
+                <br>
+                In the footer section, we have added the contact information of our business same as the reference website.
+                <br>
+                We have also added links for our watch collections and also for our pages so that the customers could have easy access to these. 
+                <br>
+                There is a copyright of our website below the footer same as the reference website.
+                <b><a href="../pages/Research.html" style="color: orangered;">Learn More</a></b>
+            </p>
+        </article> 
+        <!-- Overview of About Us Page -->
+        <section>
+            <h2>Our Team</h2>
+            <div class="member">
+                <img src="../images/Rupesh.JPG" alt="Rupesh's Image">
+                <img src="../images/Elle.JPG" alt="Elle's Image">
+                <img src="../images/Dikshika.JPG" alt="Dikshika's Image">
+                <img src="../images/Manish.JPG" alt="Manish's Image">
+                <p><b><a href="../pages/AboutUs.html" style="color: orangered;">Know more about our team</a></b></p>
+            </div>
+        </section>
+    
+        <!-- Footer section -->
+        <footer>
+            <div class="footer-section"> 
+                <h3>Contact Us</h3> 
+                <ul> 
+                    <li>Email: timekeepers@gmai.com</li> 
+                    <li>Phone: 9800000000</li> 
+                    <li>Address: Putalisadak, Kathmandu, Nepal</li> 
+                </ul> 
+            </div>
+            <div class="footer-section"> 
+                <h3>Menu</h3> 
+                <ul> 
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="../pages/Blog.html">Blog</a></li>
+                    <li><a href="../pages/Products.html">Products</a></li>
+                    <li><a href="../pages/Research.html">Research</a></li>
+                    <li><a href="../pages/AboutUs.html">About Us</a></li> 
+                </ul> 
+            </div>
+            <div class="footer-section">
+                <h3>Collections</h3>
+                <ul>
+                    <li><a href="../pages/Products.html#LuxuryCollection">Luxury Collection</a></li>
+                    <li><a href="../pages/Products.html#SportsCollection">Sports Collection</a></li>
+                    <li><a href="../pages/Products.html#Men'sCollection">Men's Collection</a> </li>
+                    <li><a href="../pages/Products.html#KidsCollection">Kids Collection</a></li>
+                    <li><a href="../pages/Products.html#Women'sCollection">Women's Collection</a></li>
+                    <li><a href="../pages/Products.html#SmartwatchCollection">Smartwatch Collection</a></li>
+                </ul>
+            </div>
+        </footer>
+        <div class="copyright">
+            &copy;2025 Time Keepers. All rights reserved.
+        </div>
+    </body>
+</html>

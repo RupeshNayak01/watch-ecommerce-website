@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="description" content="Login - Time Keepers">
+    <title>Login - Time Keepers</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <style>
+        /* Keep design consistent with your site */
+        body {
+            background-color: #ecf0f1;
+        }
+
+        .login-container {
+            width: 30%;
+            margin: 80px auto;
+            padding: 30px;
+            background-color: white;
+            border: 1px solid #bdc3c7;
+            text-align: center;
+        }
+
+        .login-container h2 {
+            color: #2c3e50;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #bdc3c7;
+        }
+
+        button {
+            width: 95%;
+            padding: 10px;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: burlywood;
+            color: black;
+        }
+
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+
+    <script>
+        function validateLogin() {
+            const username = document.getElementById("username").value;
+            const password = document.getElementById("password").value;
+            const error = document.getElementById("error");
+
+            // Simple validation (you can change later)
+            if (username === "admin" && password === "1234") {
+                alert("Login successful!");
+                window.location.href = "Home.html"; // redirect to home
+            } else {
+                error.textContent = "Invalid username or password!";
+                return false;
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Header (same as your homepage) -->
+    <header>
+        <img src="../images/logo.png" alt="Shop logo" style="width: 200px;">
+
+        <nav>
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="../pages/Blog.html">Blog</a></li>
+                <li><a href="../pages/Products.html">Products</a></li>
+                <li><a href="../pages/Research.html">Research</a></li>
+                <li><a href="../pages/AboutUs.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Login Form -->
+    <div class="login-container">
+        <h2>Login to Time Keepers</h2>
+
+        <form onsubmit="return validateLogin()">
+            <input type="text" id="username" placeholder="Enter Username" required><br>
+            <input type="password" id="password" placeholder="Enter Password" required><br>
+
+            <button type="submit">Login</button>
+            <p id="error" class="error"></p>
+        </form>
+    </div>
+
+    <!-- Footer (same style as yours) -->
+    <footer>
+        <div class="footer-section"> 
+            <h3>Contact Us</h3> 
+            <ul> 
+                <li>Email: timekeepers@gmail.com</li> 
+                <li>Phone: 9800000000</li> 
+                <li>Address: Putalisadak, Kathmandu, Nepal</li> 
+            </ul> 
+        </div>
+
+        <div class="footer-section"> 
+            <h3>Menu</h3> 
+            <ul> 
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="../pages/Blog.html">Blog</a></li>
+                <li><a href="../pages/Products.html">Products</a></li>
+                <li><a href="../pages/Research.html">Research</a></li>
+                <li><a href="../pages/AboutUs.html">About Us</a></li> 
+            </ul> 
+        </div>
+    </footer>
+
+    <div class="copyright">
+        &copy;2025 Time Keepers. All rights reserved.
+    </div>
+
+</body>
+</html>

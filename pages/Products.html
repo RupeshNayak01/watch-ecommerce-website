@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- meta tag for search engine optimization -->
+        <meta name="owner" content="Rupesh Nayak, Elle Shrestha, Dikshika Gurung, Manish Thapa"/>
+        <meta name="description" content="One of the most trusted, popular and pioneer watch store in Nepal"/>
+        <meta name="keywords" content="watch, kids watch, luxury watch, smartwatch, classic watch, women's watch, sports watch"/>
+        <title>Products - Time Keepers</title>
+
+        <!-- This is the link of the external CSS file -->
+        <link rel="stylesheet" href="../css/styles.css"> 
+        <style>
+            /* Styling for the product items */
+            .product {
+                border: 1px solid #bdc3c7;
+                padding: 16px;
+                margin: 16px;
+                display: inline-block;
+                background-color: white;
+                width: 30%;
+                text-align: left;
+                vertical-align: top;
+            }
+    
+            /* Ensure images are responsive */
+            .product img {
+                width: 100%;
+                height: auto;
+                transition: transform 0.3s ease, filter 0.3s ease; /* Add transition effects */
+            }
+
+            /* Hover effect on the images */ 
+            .product img:hover { 
+                transform: scale(1.07); /* Scale up the image */
+            }
+    
+            /* Styling for product prices */
+            .original-price {
+                text-decoration: line-through;
+                color: #999;
+            }
+    
+            .discounted-price {
+                color: #e74c3c;
+                font-weight: bold;
+            }
+
+            /* Styles for review forms */
+            .reviews form { 
+                display: flex;
+                flex-direction: column;
+            } 
+            .reviews input, .reviews textarea { 
+                width: 90%; 
+                margin-bottom: 10px; 
+                padding: 10px; 
+                border: 1px solid #ccc; 
+                border-radius: 4px;
+            }
+
+            /* Style for product details (initially hidden) */ 
+            .product-details { 
+                display: none;
+                text-align: left;
+                margin-top: 10px;
+            } 
+            /* Styling for buttons */ 
+            button { 
+                padding: 10px 20px; 
+                border: none; 
+                background-color: #0381bb; 
+                color: white; 
+                border-radius: 4px; 
+                cursor: pointer; 
+            } 
+            button:hover {
+                background-color: #031e94;
+            }
+        </style>
+        <script>
+            // Function to toggle the visibility of product details
+            function toggleDetails(detailsId) {
+                const details = document.getElementById(detailsId); // selection of element to change the elements inside it using JS
+                if (details.style.display === "none" || details.style.display === "") {
+                    details.style.display = "block";
+                } else {
+                  details.style.display = "none";
+                }
+            }
+
+            // Function to Popup message after submitting review
+            function validateReview(formId) {
+                var rev = document.getElementById(formId).querySelector("textarea[name='review']").value;
+                if (rev == ""){
+                    alert("Empty review. Please give your review");
+                }
+                else{
+                    alert("Thanks for the review");
+                }
+            }
+
+            // Function to Popup message after clicking add to cart button
+            function showPopup1() {
+                alert("Product added to cart successfully!");
+            }
+        </script>
+    </head>
+    <body>
+        <!-- Header section -->
+        <header>
+            <!-- Website logo with inline CSS -->
+            <img src="../images/logo.png" alt="Shop logo" style="width: 200px; height: auto; margin: 0; padding: 0;">
+            <!-- Navigation Menu -->
+            <nav>
+                <ul>
+                    <li><a href="../Home.html">Home</a></li>
+                    <li><a href="Blog.html">Blog</a></li>
+                    <li><a href="Products.html">Products</a></li>
+                    <li><a href="Research.html">Research</a></li>
+                    <li><a href="AboutUs.html">About Us</a></li>
+                </ul>
+            </nav>
+        </header>
+    
+        <!-- Content of Product Page -->
+        <section>
+            <div id="LuxuryCollection"> <!-- This id helps to direct to this particular section of a page -->
+                <h2>Luxury Collection</h2>
+                <div class="product">
+                    <img src="../images/Patek Philippe Clatrava 5196G.jpg" alt="watch 1"> <!-- Image of the watch -->
+                    <h3>Patek Philippe Calatrava 5196G</h3>
+                    <p>
+                        <span class="original-price">Rs 1,50,000</span> <span class="discounted-price">Rs 1,25,500</span> <!-- Price -->
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button> <!-- Add to cart button -->
+                    </p>
+                    <button onclick="toggleDetails('details1')">View Details</button> <!-- Button to show hidden details -->
+                    <div id="details1" class="product-details">
+                        <p>Detailed Description: The Patek Philippe Calatrava 5196G is a perfect example of understated luxury. With its simple and elegant design, this watch features a white gold case and is powered by a hand-wound movement. </p>
+                        <p><br>Specifications:<br>
+                           <br>Material: 18k White Gold<br>
+                           <br>Size: 38mm<br>
+                           <br>Movement: Manual-winding with a 44-hour power reserve<br>
+                           <br>Water Resistance: 30 meters<br>
+                           <br>Crystal: Sapphire crystal<br>
+                           <br>Features: Hours, minutes, and small seconds<br>
+                        </p>
+                        <!-- Review Section -->
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★★ - A true statement piece.</li>
+                                <li>★★★★☆ -  Worth every penny!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm1" onsubmit="return validateReview('reviewForm1')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/Audemars piguet royal oak 15400st.jpg" alt="Watch Image 2"> 
+                    <h3>Audemars Piguet Royal Oak 15400ST</h3>
+                    <p>
+                        <span class="original-price">Rs 96,000</span> <span class="discounted-price">Rs 75,000</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details2')">View Details</button>
+                    <div id="details2" class="product-details">
+                        <p>Detailed Description: The Audemars Piguet Royal Oak 15400ST is known for its iconic octagonal bezel and integrated bracelet. It offers a perfect mix of casual and luxury aesthetics, ideal for those who enjoy fine details and innovation.</p>
+                        <p> <br>Specifications:<br>
+                            <br>Material: Stainless Steel<br>
+                            <br>Size: 41mm<br>
+                            <br>Movement: Automatic with a 60-hour power reserve<br>
+                            <br>Water Resistance: 50 meters<br>
+                            <br>Crystal: Sapphire crystal<br>
+                            <br>Features: Date display and central hours, minutes, and seconds<br>
+                        </p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★☆☆ - A masterpiece of design and craftsmanship.</li>
+                                <li>★★★★★ - Elegant, sophisticated, and instantly recognizable!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm2" onsubmit="return validateReview('reviewForm2')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/rolex day-date 40 .jpg" alt="Watch Image 3"> 
+                    <h3>Rolex Day-Date 40</h3>
+                    <p>
+                        <span class="original-price">Rs 2,39,999</span> <span class="discounted-price">Rs 2,00,000</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details3')">View Details</button>
+                    <div id="details3" class="product-details">
+                        <p>Detailed Description:The Rolex Day-Date 40 is a symbol of elegance and prestige and known for its classy "President" bracelet, this watch is often associated with influential leaders worldwide.</p>
+                        <p> <br>Specifications: <br>
+                            <br>Material: Available in 18k Yellow, White, or Everose Gold<br>
+                            <br>Size: 40mm<br>
+                            <br>Movement: Automatic with a 70-hour power reserve<br>
+                            <br>Water Resistance: 100 meters<br>
+                            <br>Crystal: Scratch-resistant sapphire crystal<br>
+                            <br>Features: Day and Date displays<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★☆ - Great watch, very stylish!</li>
+                                <li>★★★★☆ - Tough and reliable.</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm3" onsubmit="return validateReview('reviewForm3')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/vacheron constantin overseas.webp" alt="Watch Image 4"> 
+                    <h3>Vacheron Constantin Overseas</h3>
+                    <p>
+                        <span class="original-price">Rs 1,69,999</span> <span class="discounted-price">Rs 1,20,000</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details4')">View Details</button>
+                    <div id="details4" class="product-details">
+                        <p>Detailed Description: The Vacheron Constantin Overseas is a luxury sports watch that combines elegant design with practicality and known for its stylish looks and interchangeable straps (metal, rubber, or leather).</p>
+                        <p> <br>Specifications: <br>
+                            <br>Material: Stainless Steel<br>
+                            <br>Size: 41mm<br>
+                            <br>Movement: Automatic with a 60-hour power reserve<br>
+                            <br>Water Resistance: 150 meters<br>
+                            <br>Crystal: Sapphire crystal<br>
+                            <br>Features: Date display and central hours, minutes, and seconds<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★☆☆ - Bold, dynamic, and eye-catching.</li>
+                                <li>★★★★☆ - A standout piece in the luxury watch world!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm4" onsubmit="return validateReview('reviewForm4')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="SportsCollection">
+                <h2>Sports Collection</h2>
+                <div class="product">
+                    <img src="../images/garmin forerunner 945.webp" alt="Watch Image 5"> <!-- High-quality image of the watch -->
+                    <h3>Garmin Forerunner 945</h3>
+                    <p>
+                        <span class="original-price">Rs 4,999</span> <span class="discounted-price">Rs 4,599</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details5')">View Details</button>
+                    <div id="details5" class="product-details">
+                        <p>Detailed Description:A premium sports watch for athletes, the Garmin Forerunner 945 is packed with features for running, cycling, swimming, and more. </p>
+                        <p> <br>Specifications:<br> 
+                            <br>Display: 1.2-inch color display<br>
+                            <br>Battery Life: 2 weeks (smartwatch), 36 hours (GPS mode)<br>
+                            <br>Water Resistance: 50 meters<br>
+                            <br>Health Features: Heart rate, VO2 max, sleep, stress tracking<br>
+                            <br>Connectivity: GPS, GLONASS, Bluetooth, Wi-Fi<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★☆ - Perfect for athletes!</li>
+                                <li>★★★★★ - Great battery life and durability.</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm5" onsubmit="return validateReview('reviewForm5')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/suunto 9 baro.webp" alt="Watch Image 6"> 
+                    <h3>Suunto 9 Baro</h3>
+                    <p>
+                        <span class="original-price">Rs 10,689</span> <span class="discounted-price">Rs 10,000</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details6')">View Details</button>
+                    <div id="details6" class="product-details">
+                        <p>Detailed Description:  Built for endurance athletes, the Suunto 9 Baro is a rugged, durable watch designed for long training sessions and outdoor activities.</p>
+                        <p> <br>Specifications: <br>
+                            <br>Display: 1.3-inch color touchscreen<br>
+                            <br>Battery Life: Up to 120 hours (GPS mode)<br>
+                            <br>Water Resistance: 100 meters<br>
+                            <br>Health Features: Heart rate, sleep, stress monitoring<br>
+                            <br>Connectivity: GPS, GLONASS, Bluetooth<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★★ - Perfect for adventurers.</li>
+                                <li>★★★★☆ - Super light and fast, perfect for runners!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm6" onsubmit="return validateReview('reviewForm6')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/polar vantage v2.jpg" alt="Watch Image 7"> 
+                    <h3>Polar Vantage V2</h3>
+                    <p>
+                        <span class="original-price">Rs 13,299</span> <span class="discounted-price">Rs 12,599</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details7')">View Details</button>
+                    <div id="details7" class="product-details">
+                        <p>Detailed Description:  The Polar Vantage V2 is a lightweight, advanced sports watch made for serious athletes and offers features like training load, recovery status, and running power for optimized performance.</p>
+                        <p> <br>Specifications: <br>
+                            <br>Display: 1.2-inch color touchscreen<br>
+                            <br>Battery Life: 7 days (smartwatch), 40 hours (GPS mode)<br>
+                            <br>Water Resistance: 100 meters<br>
+                            <br>Health Features: Heart rate, sleep tracking, recovery insights<br>
+                            <br>Connectivity: GPS, GLONASS, Bluetooth, Wi-Fi<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★☆ - Ideal for multisport athletes.</li>
+                                <li>★★★★★ - Perfect for everyday use!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm7" onsubmit="return validateReview('reviewForm7')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/coros pace 2.jpg" alt="Watch Image 8"> 
+                    <h3>Coros Pace 2</h3>
+                    <p>
+                        <span class="original-price">Rs 16,899</span> <span class="discounted-price">Rs 14,299</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details8')">View Details</button>
+                    <div id="details8" class="product-details">
+                        <p>Detailed Description: The Coros Pace 2 is a lightweight, affordable sports watch that packs a punch with its fitness features. It’s great for runners and cyclists, offering detailed metrics without being bulky.</p>
+                        <p> <br>Specifications: <br>
+                            <br>Display: 1.2-inch color touchscreen<br>
+                            <br>Battery Life: 30 hours (GPS mode)<br>
+                            <br>Water Resistance: 50 meters<br>
+                            <br>Health Features: Heart rate, sleep tracking, training load<br>
+                            <br>Connectivity: GPS, GLONASS, Bluetooth<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★☆ - Perfect for fitness enthusiasts!</li>
+                                <li>★★★☆☆ - Stylish, great for fitness tracking, and offers long battery life!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm8" onsubmit="return validateReview('reviewForm8')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="Men'sCollection">
+                <h2>Men's Collection</h2>
+                <div class="product">
+                    <img src="../images/rolex submariner date.jpg" alt="Watch Image 9"> 
+                    <h3> Rolex Submariner Date</h3>
+                    <p>
+                        <span class="original-price">Rs 25,999</span> <span class="discounted-price">Rs 22,999</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details9')">View Details</button>
+                    <div id="details9" class="product-details">
+                        <p>Detailed Description: The Rolex Submariner Date is one of the most iconic dive watches in the world and known for its durability and water resistance and everyday wear.</p>
+                        <p> <br>Specifications:<br>
+                            <br>Movement: Automatic <br>
+                            <br>Case: 41mm Oystersteel<br>
+                            <br>Water Resistance: 300 meters<br>
+                            <br>Power Reserve: 70 hours<br>
+                            <br>Functions: Date display, time display, rotating bezel<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★☆ - Incredible value for money!</li>
+                                <li>★★★☆☆ -  A great choice for everyday wear.</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm9" onsubmit="return validateReview('reviewForm9')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/Omega seamaster diver 300m.webp" alt="Watch Image 10"> 
+                    <h3>Omega Seamaster Diver 300M</h3>
+                    <p>
+                        <span class="original-price">Rs 15,999</span> <span class="discounted-price">Rs 12,675</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details10')">View Details</button>
+                    <div id="details10" class="product-details">
+                        <p>Detailed Description: The Omega Seamaster Diver 300M combines cutting-edge technology with a sleek, elegant design. It’s a favorite among divers, known for its precision and style.</p>
+                        <p> <br>Specifications:<br>
+                            <br>Movement: Automatic <br>
+                            <br>Case: 42mm Stainless Steel<br>
+                            <br>Water Resistance: 300 meters<br>
+                            <br>Power Reserve: 55 hours<br>
+                            <br>Functions: Date display, time display, ceramic bezel<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★★ - Comfortable and stylish for every occasion.</li>
+                                <li>★★★★★ - Classic design with modern features!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm10" onsubmit="return validateReview('reviewForm10')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/breitling navitimer 01.jpg" alt="Watch Image 11"> 
+                    <h3>Breitling Navitimer 01</h3>
+                    <p>
+                        <span class="original-price">Rs 6,799</span> <span class="discounted-price">Rs 4,999</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details11')">View Details</button>
+                    <div id="details11" class="product-details">
+                        <p>Detailed Description: The Breitling Navitimer 01 is a watch designed for aviators with its distinct slide rule bezel and it’s not just stylish but also functional for flight calculations.</p>
+                        <p> <br>Specifications: <br>
+                            <br>Movement: Automatic <br>
+                            <br>Case: 43mm Stainless Steel<br>
+                            <br>Water Resistance: 30 meters<br>
+                            <br>Power Reserve: 70 hours<br>
+                            <br>Functions: Chronograph, date display, time display<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★☆☆ - A watch for those who appreciate the finer things in life.</li>
+                                <li>★★★★☆ - Elegant, refined, and timeless!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm11" onsubmit="return validateReview('reviewForm11')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/IWC big pilot's watch.webp" alt="Watch Image 12"> 
+                    <h3>IWC Big Pilot's Watch</h3>
+                    <p>
+                        <span class="original-price">Rs 9,570</span> <span class="discounted-price">Rs 7,299</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details12')">View Details</button>
+                    <div id="details12" class="product-details">
+                        <p>Detailed Description: The IWC Big Pilot’s Watch stands out with its large case and bold design, inspired by aviation. It’s ideal for those who enjoy a striking, functional timepiece.</p>
+                        <p> <br>Specifications: <br>
+                            <br>Movement: Automatic <br>
+                            <br>Case: 46mm Titanium<br>
+                            <br>Water Resistance: 60 meters<br>
+                            <br>Power Reserve: 7 days<br>
+                            <br>Functions: Date display, time display<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★☆ - Sophisticated and elegant!</li>
+                                <li>★★★★★ - A perfect dress watch for any occasion.</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm12" onsubmit="return validateReview('reviewForm12')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="KidsCollection">
+                <h2>Kids Collection</h2>
+                <div class="product">
+                    <img src="../images/ticktalk-4.webp" alt="Watch Image 13">
+                    <h3>TickTalk 4</h3>
+                    <p>
+                        <span class="original-price">Rs 5,399</span> <span class="discounted-price">Rs 3,499</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details13')">View Details</button>
+                    <div id="details13" class="product-details">
+                        <p>Detailed Description:The TickTalk 4 is a versatile smartwatch designed for kids, combining safety features with fun. It includes video calling, text messaging, and real-time location tracking. Parents can monitor their child’s activity through a mobile app, ensuring peace of mind.</p>
+                        <p> <br>Specifications:<br>
+                            <br>Display: 1.4-inch touchscreen<br>
+                            <br>Battery Life: 20+ hours<br>
+                            <br>Water Resistance: IP67 (Splashproof)<br>
+                            <br>Features: Video calls, voice messaging, GPS tracking<br>
+                            <br>Connectivity: Wi-Fi, Bluetooth, 4G LTE<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★★ - Great for active kids with messaging and GPS tracking.</li>
+                                <li>★★★★☆ - Stylish and safe!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm13" onsubmit="return validateReview('reviewForm13')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/garmin bounce.jpg" alt="Watch Image 14"> 
+                    <h3>Garmin Bounce</h3>
+                    <p>
+                        <span class="original-price">Rs 6,799</span> <span class="discounted-price">Rs 5,399</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details14')">View Details</button>
+                    <div id="details14" class="product-details">
+                        <p>Detailed Description:  The Garmin Bounce is a colorful and durable smartwatch for kids that includes GPS tracking, messaging, and fitness features. It’s perfect for active children, offering a combination of fun and safety features for both the kids and parents.</p>
+                        <p> <br>Specifications: <br>
+                            <br>Display: 1.3-inch color touchscreen<br>
+                            <br>Battery Life: Up to 5 days<br>
+                            <br>Water Resistance: 5 ATM (50 meters)
+                            <br>Features: Two-way texting, location tracking, fitness tracking<br>
+                            <br>Connectivity: Wi-Fi, Bluetooth, optional 4G LTE<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★☆☆ - Super safe for kids!</li>
+                                <li>★★★★★ - Reliable and easy to use.</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm14" onsubmit="return validateReview('reviewForm14')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/xplora x5 play.jpg" alt="Watch Image 15">
+                    <h3> Xplora X5 Play</h3>
+                    <p>
+                        <span class="original-price">Rs 9,599</span> <span class="discounted-price">Rs 6,999</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details15')">View Details</button>
+                    <div id="details15" class="product-details">
+                        <p>Detailed Description: The Xplora X5 Play is a child-friendly smartwatch that offers two-way calling, messaging, and GPS tracking. It also has an SOS feature to alert parents if there’s an emergency.</p>
+                        <p> <br>Specifications:<br>
+                            <br>Display: 1.4-inch touchscreen<br>
+                            <br>Battery Life: Up to 48 hours<br>
+                            <br>Water Resistance: IP67 (Splashproof)<br>
+                            <br>Features: Calling, messaging, GPS tracking, geofencing, SOS button<br>
+                            <br>Connectivity: 4G LTE, Wi-Fi, Bluetooth<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★☆ - Durable and easy for younger children to use!</li>
+                                <li>★★★★★ - Colorful, stylish, and a great first watch for kids to learn to tell time.</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm15" onsubmit="return validateReview('reviewForm15')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/vtech kidizoom smartwatch dx2.jpeg" alt="Watch Image 16"> 
+                    <h3> VTech Kidizoom Smartwatch DX2</h3>
+                    <p>
+                        <span class="original-price">Rs 4,899</span> <span class="discounted-price">Rs 2,999</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details16')">View Details</button>
+                    <div id="details16" class="product-details">
+                        <p>Detailed Description: The VTech Kidizoom Smartwatch DX2 is a fun and easy-to-use smartwatch for young children. It offers games, a camera, and basic fitness tracking.</p>
+                        <p> <br>Specifications:<br>
+                            <br>Display: 1.44-inch color touchscreen<br>
+                            <br>Battery Life: Up to 2 hours of continuous play<br>
+                            <br>Water Resistance: Splashproof<br>
+                            <br>Features: Dual cameras, games, alarms<br>
+                            <br>Connectivity: No cellular or Wi-Fi connectivity<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★☆☆ - Interactive watch with games, a camera, and fun activities for kids to enjoy.</li>
+                                <li>★★★★☆ - Great for kids who love sports!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm16" onsubmit="return validateReview('reviewForm16')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="Women'sCollection">
+                <h2>Women's Collection</h2>
+                <div class="product">
+                    <img src="../images/omega constellation quartz.webp" alt="Watch Image 17"> 
+                    <h3> Omega Constellation Quartz</h3>
+                    <p>
+                        <span class="original-price">Rs 12,899</span> <span class="discounted-price">Rs 10,299</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details17')">View Details</button>
+                    <div id="details17" class="product-details">
+                        <p>Detailed Description: The Omega Constellation is a sophisticated and stylish watch with a distinctive design, featuring the signature "Griffes" or claws on the case. It combines both elegance and functionality, ideal for daily wear.</p>
+                        <p> <br>Specifications: <br>
+                            <br>Movement: Quartz<br>
+                            <br>Case: 27mm Stainless Steel<br>
+                            <br>Water Resistance: 30 meters<br>
+                            <br>Power Reserve: Battery-powered<br>
+                            <br>Functions: Date display, time display<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★☆ - Great for daily wear or special occasions with its clean design.</li>
+                                <li>★★★★★ - Excellent quality, highly recommend!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm17" onsubmit="return validateReview('reviewForm17')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/cartier ballon bleu.jpg" alt="Watch Image 18"> 
+                    <h3>Cartier Ballon Bleu</h3>
+                    <p>
+                        <span class="original-price">Rs 7,899</span> <span class="discounted-price">Rs 6,999</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details18')">View Details</button>
+                    <div id="details18" class="product-details">
+                        <p>Detailed Description:The Cartier Ballon Bleu is a symbol of luxury and sophistication. The round shape and blue sapphire crown make it one of the most recognizable women’s watches, perfect for any occasion.
+                        </p>
+                        <p> <br>Specifications: <br>
+                            <br>Movement: Automatic <br>
+                            <br>Case: 28mm Stainless Steel<br>
+                            <br>Water Resistance: 30 meters<br>
+                            <br>Power Reserve: 42 hours<br>
+                            <br>Functions: Date display, time display<br>
+
+                        </p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★★ - Luxury at its finest.</li>
+                                <li>★★★★☆ - A stunning, iconic watch that never goes out of style!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm18" onsubmit="return validateReview('reviewForm18')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/rolex datejust 36mm.webp" alt="Watch Image 19"> 
+                    <h3> Rolex Datejust 36mm</h3>
+                    <p>
+                        <span class="original-price">Rs 15,899</span> <span class="discounted-price">Rs 12,499</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details19')">View Details</button>
+                    <div id="details19" class="product-details">
+                        <p>Detailed Description:The Rolex Datejust is a classic and elegant watch, renowned for its timeless design and precision.It is suitable for many wrist sizes and perfect for both formal and casual occasions.
+                        </p>
+                        <p> <br>Specifications:<br>
+                            <br>Movement: Automatic (Caliber 3235)<br>
+                            <br>Case: 36mm Oystersteel<br>
+                            <br>Water Resistance: 100 meters<br>
+                            <br>Power Reserve: 70 hours<br>
+                            <br>Functions: Date display, time display<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★★ - A perfect choice for those who love simplicity!</li>
+                                <li>★★★★★ - A luxury timepiece worth investing in!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm19" onsubmit="return validateReview('reviewForm19')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/longines doicevita.jpg" alt="Watch Image 20"> 
+                    <h3>Longines DolceVita</h3>
+                    <p>
+                        <span class="original-price">Rs 4,989</span> <span class="discounted-price">Rs 4,199</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details20')">View Details</button>
+                    <div id="details20" class="product-details">
+                        <p>Detailed Description: The Longines DolceVita is inspired by the timeless beauty of Italian glamour. Its rectangular case gives it a unique and elegant appeal, suitable for women who appreciate both luxury and fashion.
+                        </p>
+                        <p> <br>Specifications:<br>
+                            <br>Movement: Quartz<br>
+                            <br>Case: 20.3mm x 32mm Stainless Steel<br>
+                            <br>Water Resistance: 30 meters<br>
+                            <br>Power Reserve: Battery-powered<br>
+                            <br>Functions: Time display, Date display<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★☆☆ - Great watch, very stylish!</li>
+                                <li>★★★☆☆ - Sleek, elegant, and versatile!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm20" onsubmit="return validateReview('reviewForm20')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="SmartwatchCollection">
+                <h2>Smartwatch Collection</h2>
+                <div class="product">
+                    <img src="../images/samsung galaxy watch 6.jpeg" alt="Watch Image 21">
+                    <h3>Samsung Galaxy Watch 6</h3>
+                    <p>
+                        <span class="original-price">Rs 23,499</span> <span class="discounted-price">Rs 20,599</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details21')">View Details</button>
+                    <div id="details21" class="product-details">
+                        <p>Detailed Description:  A stylish smartwatch that delivers top-notch fitness tracking, a vibrant display, and strong battery life. It works well with both Android and iOS devices.</p>
+                        <p> <br>Specifications: <br>
+                            <br>1.5-inch Super AMOLED display<br>
+                            <br>40-hour battery life<br>
+                            <br>GPS and Bluetooth<br>
+                            <br>Water resistance (5 ATM)<br>
+                            <br>Heart rate, sleep, and fitness tracking<br></p>
+                        <!-- Review Section -->
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★★ - Perfect blend of style and functionality.</li>
+                                <li>★★★★★ - The health features are top-notch!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm21" onsubmit="return validateReview('reviewForm21')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/apple-watch-series-8.webp" alt="Watch Image 22"> 
+                    <h3>Apple Watch Series 8</h3>
+                    <p>
+                        <span class="original-price">Rs 49,999</span> <span class="discounted-price">Rs 45,999</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details22')">View Details</button>
+                    <div id="details22" class="product-details">
+                        <p>Detailed Description:  The Apple Watch Series 8 offers a sleek design with health features like blood oxygen monitoring, and advanced fitness tracking. It works seamlessly with iPhones and includes a variety of apps.</p>
+                        <p> <br>Specifications:<br>
+                            <br>1.9-inch Always-On Retina display<br>
+                            <br>18-hour battery life<br>
+                            <br>GPS and Cellular options<br>
+                            <br>50m water resistance<br>
+                            <br>Heart rate monitoring, fall detection<br>
+                            </p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★☆ - Great watch, very stylish!</li>
+                                <li>★★★★★ - Excellent quality, highly recommend!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm22" onsubmit="return validateReview('reviewForm22')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/fitbit charge 5.jpg" alt="Watch Image 23"> 
+                    <h3>Fitbit Charge 5</h3>
+                    <p>
+                        <span class="original-price">Rs 10,299</span> <span class="discounted-price">Rs 9,199</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details23')">View Details</button>
+                    <div id="details23" class="product-details">
+                        <p>Detailed Description: A slim yet powerful fitness tracker that includes heart rate monitoring, built-in GPS, and stress management tools, making it ideal for fitness enthusiasts.
+                        </p>
+                        <p> <br>Specifications:<br>
+                            <br>7-day battery life<br>
+                            <br>Built-in GPS<br>
+                            <br>50m water resistance<br>
+                            <br>Sleep, heart rate, and ECG monitoring<br>
+                            <br>Compatible with both iOS and Android<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★☆☆ - A great smartwatch for Android users.</li>
+                                <li>★★★★☆ -  A solid all-rounder.</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm23" onsubmit="return validateReview('reviewForm23')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="product">
+                    <img src="../images/garmin forerunner 255.webp" alt="Watch Image 24"> 
+                    <h3>Garmin Forerunner 255</h3>
+                    <p>
+                        <span class="original-price">Rs 13,250</span> <span class="discounted-price">Rs 10,699</span>
+                        <button style="margin: 0 20px;" type="add-to-cart" onclick="showPopup1()">Add to Cart</button>
+                    </p>
+                    <button onclick="toggleDetails('details24')">View Details</button>
+                    <div id="details24" class="product-details">
+                        <p>Detailed Description:A top choice for athletes, this watch offers advanced fitness features, including running and cycling metrics, and comes with long battery life for training sessions.
+                        </p>
+                        <p> <br>Specifications: <br>
+                            <br>1.3-inch color display<br>
+                            <br>14 days battery life<br>
+                            <br>Built-in GPS<br>
+                            <br>Water resistance <br>
+                            <br>Sleep, heart rate, and stress tracking<br>
+                            <br>Multi-sport support<br></p>
+                        <div class="reviews">
+                            <p>Customer Reviews:</p>
+                            <ul>
+                                <li>★★★★☆ - Sleek design, great fitness tracking, and solid battery life.</li>
+                                <li>★★★☆☆ - Built for adventure!</li>
+                            </ul>
+                            <h4>Add a review</h4>
+                            <form id="reviewForm24" onsubmit="return validateReview('reviewForm24')"> <!-- Customer review form with validation -->
+                                <textarea name="review" placeholder="Your review"></textarea> 
+                                <button type="submit">Submit Review</button> 
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- Footer section -->
+        <footer>
+            <div class="footer-section"> 
+                <h3>Contact Us</h3> 
+                <ul> 
+                    <li>Email: timekeepers@gmai.com</li> 
+                    <li>Phone: 9800000000</li> 
+                    <li>Address: Putalisadak, Kathmandu, Nepal</li> 
+                </ul> 
+            </div>
+            <div class="footer-section"> 
+                <h3>Menu</h3> 
+                <ul> 
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="../pages/Blog.html">Blog</a></li>
+                    <li><a href="../pages/Products.html">Products</a></li>
+                    <li><a href="../pages/Research.html">Research</a></li>
+                    <li><a href="../pages/AboutUs.html">About Us</a></li> 
+                </ul> 
+            </div>
+            <div class="footer-section">
+                <h3>Collections</h3>
+                <ul>
+                    <li><a href="../pages/Products.html#LuxuryCollection">Luxury Collection</a></li>
+                    <li><a href="../pages/Products.html#SportsCollection">Sports Collection</a></li>
+                    <li><a href="../pages/Products.html#Men'sCollection">Men's Collection</a> </li>
+                    <li><a href="../pages/Products.html#KidsCollection">Kids Collection</a></li>
+                    <li><a href="../pages/Products.html#Women'sCollection">Women's Collection</a></li>
+                    <li><a href="../pages/Products.html#SmartwatchCollection">Smartwatch Collection</a></li>
+                </ul>
+            </div>
+        </footer>
+        <div class="copyright">
+            &copy;2025 Time Keepers. All rights reserved.
+        </div>
+    </body>
+</html>
